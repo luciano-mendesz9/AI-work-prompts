@@ -198,10 +198,10 @@ As instruções deste prompt têm prioridade. O PDF deve ser utilizado como refe
 
 Antes de concluir, verifique se:
 
-* Todas as **35 questões** do DOCX foram inseridas;
+* Todas as **35 ou 40 questões** do DOCX foram inseridas;
 * Nenhuma questão foi duplicada ou omitida;
 * A ordem original das questões foi preservada;
-* A numeração vai corretamente da Questão 01 à Questão 35;
+* A numeração vai corretamente da Questão 01 à Questão 35 ou 40;
 * Todos os textos estão em Arial;
 * O espaçamento entre linhas está configurado como **1,5**;
 * Existe uma linha em branco entre cada enunciado e suas alternativas;
