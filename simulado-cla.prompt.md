@@ -7,7 +7,7 @@ Crie um novo documento no **Google Docs**, totalmente formatado e pronto para us
 Utilize os arquivos fornecidos da seguinte maneira:
 
 * O arquivo em formato **PDF** deve ser usado como **modelo visual e estrutural** do novo simulado.
-* O arquivo em formato **DOCX** contém as **35 questões** que deverão ser inseridas no novo documento.
+* O arquivo em formato **DOCX** contém as **35 ou 40 questões** que deverão ser inseridas no novo documento.
 * O novo documento deve manter o padrão visual do PDF, mas conter todas as 35 questões presentes no DOCX.
 * Quando algum detalhe de formatação não estiver explicitamente descrito neste prompt, analise o PDF e reproduza o padrão encontrado nele.
 * Não altere o conteúdo das questões, exceto nos casos expressamente autorizados neste prompt.
